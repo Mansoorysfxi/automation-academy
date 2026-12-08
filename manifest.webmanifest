@@ -1,0 +1,13 @@
+{
+  "name": "AI Automation Academy",
+  "short_name": "Academy",
+  "description": "Learn to build AI automations and turn them into an agency, 5–10 minutes at a time.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#4f46e5",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "title": "AI Automation Academy",
+  "tagline": "Learn to build AI automations and turn them into an agency — 5–10 minutes at a time.",
+  "phases": [
+    {
+      "id": "1",
+      "title": "Hands-On Foundations",
+      "when": "Week 1",
+      "summary": "Install n8n, master data, APIs, logic and error handling, and ship your first client-style build.",
+      "units": [
+        {
+          "id": "1.1",
+          "title": "The Automation Mindset",
+          "modules": [
+            { "id": "1.1.1", "title": "You sell outcomes, not workflows", "min": 5, "device": "phone", "goal": "Explain the business result your automations create — and why that's what clients pay for.", "ready": true },
+            { "id": "1.1.2", "title": "Trigger → Steps → Result", "min": 5, "device": "phone", "goal": "Break any automation into its trigger, steps, and result.", "ready": true },
+            { "id": "1.1.3", "title": "The 5 building blocks", "min": 5, "device": "phone", "goal": "Recognize triggers, actions, data, logic, and AI steps in any process.", "ready": true },
+            { "id": "1.1.4", "title": "Rule-based steps vs. AI steps", "min": 5, "device": "phone", "goal": "Decide which steps need AI judgment and which are simple rules.", "ready": true },
+            { "id": "1.1.5", "title": "Practice: complaints into workflows", "min": 10, "device": "phone", "goal": "Turn three real client complaints into automation designs.", "ready": true }
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "Setting Up n8n",
+          "modules": [
+            { "id": "1.2.1", "title": "What n8n is and why we use it", "min": 5, "device": "phone", "goal": "Understand what n8n does and how it compares to Zapier and Make.", "ready": true },
+            { "id": "1.2.2", "title": "Docker in 5 minutes", "min": 5, "device": "phone", "goal": "Understand containers, images, and volumes well enough to run n8n.", "ready": true },
+            { "id": "1.2.3", "title": "Install and start n8n", "min": 10, "device": "laptop", "goal": "Get n8n running on your computer with Docker.", "ready": true },
+            { "id": "1.2.4", "title": "Tour the n8n editor", "min": 10, "device": "laptop", "goal": "Create your owner account and find your way around the editor.", "ready": true },
+            { "id": "1.2.5", "title": "Starting, stopping, and your data", "min": 5, "device": "laptop", "goal": "Start and stop n8n safely and know where your workflows are stored.", "ready": true }
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "Your First Workflow",
+          "modules": [
+            { "id": "1.3.1", "title": "Nodes, connections, executions", "min": 5, "device": "phone", "goal": "Understand the three core ideas behind every n8n workflow.", "ready": true },
+            { "id": "1.3.2", "title": "Create data with Manual Trigger + Edit Fields", "min": 10, "device": "laptop", "goal": "Build and run a workflow that creates sample data.", "ready": true },
+            { "id": "1.3.3", "title": "Reading node output", "min": 5, "device": "laptop", "goal": "Inspect data in the Table, JSON, and Schema views.", "ready": true },
+            { "id": "1.3.4", "title": "Running on a schedule", "min": 5, "device": "laptop", "goal": "Make a workflow run automatically with the Schedule Trigger.", "ready": true },
+            { "id": "1.3.5", "title": "Save, activate, and check history", "min": 5, "device": "laptop", "goal": "Activate a workflow and review its past executions.", "ready": true }
+          ]
+        },
+        {
+          "id": "1.4",
+          "title": "Data & Expressions",
+          "modules": [
+            { "id": "1.4.1", "title": "Items: how data flows", "min": 5, "device": "phone", "goal": "Understand that n8n passes a list of items between nodes.", "ready": true },
+            { "id": "1.4.2", "title": "Your first expressions", "min": 10, "device": "laptop", "goal": "Use {{ $json.field }} to insert data into any node field.", "ready": true },
+            { "id": "1.4.3", "title": "Referencing earlier nodes", "min": 10, "device": "laptop", "goal": "Pull data from any previous node, not just the one before.", "ready": true },
+            { "id": "1.4.4", "title": "Dates and text helpers", "min": 10, "device": "laptop", "goal": "Format dates and clean up text inside expressions.", "ready": true },
+            { "id": "1.4.5", "title": "Reshaping data with Edit Fields", "min": 10, "device": "laptop", "goal": "Rename, add, and remove fields to get data into the shape you need.", "ready": true },
+            { "id": "1.4.6", "title": "Practice: clean a messy contact", "min": 10, "device": "laptop", "goal": "Turn a messy form submission into a clean, consistent record.", "ready": true }
+          ]
+        },
+        {
+          "id": "1.5",
+          "title": "APIs & Webhooks in Practice",
+          "modules": [
+            { "id": "1.5.1", "title": "Anatomy of an HTTP request", "min": 5, "device": "phone", "goal": "Identify the URL, method, headers, and body of any API request.", "ready": true },
+            { "id": "1.5.2", "title": "GET data with the HTTP Request node", "min": 10, "device": "laptop", "goal": "Fetch data from a public API inside n8n.", "ready": true },
+            { "id": "1.5.3", "title": "Reading API docs fast", "min": 10, "device": "phone", "goal": "Find what you need in any API's documentation in minutes.", "ready": true },
+            { "id": "1.5.4", "title": "Authentication and credentials", "min": 10, "device": "laptop", "goal": "Connect to APIs securely using keys, tokens, and n8n credentials.", "ready": true },
+            { "id": "1.5.5", "title": "POST: sending data to an API", "min": 10, "device": "laptop", "goal": "Send data to an API to create something.", "ready": true },
+            { "id": "1.5.6", "title": "Receive data with a Webhook", "min": 10, "device": "laptop", "goal": "Create a URL that starts your workflow when data is sent to it.", "ready": true },
+            { "id": "1.5.7", "title": "Test vs. production webhooks", "min": 10, "device": "laptop", "goal": "Test webhooks with curl and understand test vs. production URLs.", "ready": true },
+            { "id": "1.5.8", "title": "Responding to a webhook", "min": 5, "device": "laptop", "goal": "Send a custom response back to whoever called your webhook.", "ready": true }
+          ]
+        },
+        {
+          "id": "1.6",
+          "title": "Logic & Flow Control",
+          "modules": [
+            { "id": "1.6.1", "title": "Decisions with the IF node", "min": 5, "device": "laptop", "goal": "Split a workflow into two paths based on a condition.", "ready": true },
+            { "id": "1.6.2", "title": "Routing with Switch", "min": 10, "device": "laptop", "goal": "Route items down many paths based on a value.", "ready": true },
+            { "id": "1.6.3", "title": "Filter and Remove Duplicates", "min": 5, "device": "laptop", "goal": "Keep only the items you need and drop repeats.", "ready": true },
+            { "id": "1.6.4", "title": "Combining data with Merge", "min": 10, "device": "laptop", "goal": "Join data from two branches into one.", "ready": true },
+            { "id": "1.6.5", "title": "Loops and batches", "min": 10, "device": "laptop", "goal": "Process items in batches to respect API rate limits.", "ready": true },
+            { "id": "1.6.6", "title": "Waiting and delays", "min": 5, "device": "laptop", "goal": "Pause a workflow for a set time or until a specific moment.", "ready": true },
+            { "id": "1.6.7", "title": "Sub-workflows", "min": 10, "device": "laptop", "goal": "Split big automations into reusable sub-workflows.", "ready": true }
+          ]
+        },
+        {
+          "id": "1.7",
+          "title": "Reliability & Error Handling",
+          "modules": [
+            { "id": "1.7.1", "title": "Why automations break", "min": 5, "device": "phone", "goal": "Know the common ways live automations fail.", "ready": true },
+            { "id": "1.7.2", "title": "Retries and timeouts", "min": 5, "device": "laptop", "goal": "Make nodes retry automatically when a service hiccups.", "ready": true },
+            { "id": "1.7.3", "title": "Handling errors inside a workflow", "min": 10, "device": "laptop", "goal": "Route failed items down an error path instead of stopping everything.", "ready": true },
+            { "id": "1.7.4", "title": "Error workflows and alerts", "min": 10, "device": "laptop", "goal": "Get alerted the moment any workflow fails.", "ready": true },
+            { "id": "1.7.5", "title": "Logging runs", "min": 10, "device": "laptop", "goal": "Keep a simple log of what your automations did.", "ready": true }
+          ]
+        },
+        {
+          "id": "1.8",
+          "title": "Build 1: Instant Lead Response",
+          "build": true,
+          "modules": [
+            { "id": "1.8.1", "title": "The client brief", "min": 5, "device": "phone", "goal": "Understand the problem, the spec, and what \"done\" looks like.", "ready": true },
+            { "id": "1.8.2", "title": "Connect Google to n8n", "min": 10, "device": "laptop", "goal": "Set up Google credentials so n8n can use Sheets and Gmail.", "ready": true },
+            { "id": "1.8.3", "title": "The lead capture form", "min": 10, "device": "laptop", "goal": "Build the form that collects new leads.", "ready": true },
+            { "id": "1.8.4", "title": "Save leads to Google Sheets", "min": 10, "device": "laptop", "goal": "Store every lead in a spreadsheet automatically.", "ready": true },
+            { "id": "1.8.5", "title": "Instant confirmation email", "min": 10, "device": "laptop", "goal": "Send each lead a personalized email within seconds.", "ready": true },
+            { "id": "1.8.6", "title": "Telegram alert to the owner", "min": 10, "device": "laptop", "goal": "Notify the business owner instantly on Telegram.", "ready": true },
+            { "id": "1.8.7", "title": "Error handling and edge cases", "min": 10, "device": "laptop", "goal": "Make the build reliable and test it with bad inputs.", "ready": true },
+            { "id": "1.8.8", "title": "Record your demo", "min": 10, "device": "laptop", "goal": "Record a 2-minute demo you can show to clients.", "ready": true }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "AI Inside Workflows",
+      "when": "Weeks 2–4",
+      "summary": "Add AI steps that read, classify, extract, and write — with structured output you can rely on.",
+      "units": [
+        {
+          "id": "2.1",
+          "title": "LLM Essentials",
+          "modules": [
+            { "id": "2.1.1", "title": "How LLMs work, in plain English", "min": 5, "device": "phone", "goal": "Understand what an LLM does and where it goes wrong." },
+            { "id": "2.1.2", "title": "Tokens, context, and cost math", "min": 10, "device": "phone", "goal": "Estimate what an AI automation will cost to run." },
+            { "id": "2.1.3", "title": "Choosing a model", "min": 5, "device": "phone", "goal": "Pick between smart, fast, and cheap models for each task." },
+            { "id": "2.1.4", "title": "API keys and spending limits", "min": 10, "device": "laptop", "goal": "Get an AI API key and protect yourself with spending limits." },
+            { "id": "2.1.5", "title": "Your first AI call in n8n", "min": 10, "device": "laptop", "goal": "Send a prompt to an AI model from a workflow and use the reply." }
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "Prompting for Business Tasks",
+          "modules": [
+            { "id": "2.2.1", "title": "Anatomy of a good prompt", "min": 10, "device": "phone", "goal": "Write prompts with a clear role, task, context, and format." },
+            { "id": "2.2.2", "title": "System vs. user messages", "min": 5, "device": "phone", "goal": "Know what goes in the system prompt and what goes in the user message." },
+            { "id": "2.2.3", "title": "Teaching with examples", "min": 10, "device": "laptop", "goal": "Improve accuracy by showing the AI a few examples." },
+            { "id": "2.2.4", "title": "Classification prompts", "min": 10, "device": "laptop", "goal": "Get the AI to sort text into categories reliably." },
+            { "id": "2.2.5", "title": "Extraction prompts", "min": 10, "device": "laptop", "goal": "Pull names, dates, and amounts out of messy text." },
+            { "id": "2.2.6", "title": "Summarization prompts", "min": 5, "device": "laptop", "goal": "Produce summaries that are short, accurate, and useful." },
+            { "id": "2.2.7", "title": "Writing in a brand voice", "min": 10, "device": "laptop", "goal": "Draft replies that sound like the client's business." },
+            { "id": "2.2.8", "title": "Testing prompts properly", "min": 10, "device": "laptop", "goal": "Test a prompt against real examples before trusting it." }
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "Structured Output ⭐",
+          "modules": [
+            { "id": "2.3.1", "title": "Why workflows need structure", "min": 5, "device": "phone", "goal": "Understand why free-text AI answers break automations." },
+            { "id": "2.3.2", "title": "Asking for JSON", "min": 10, "device": "laptop", "goal": "Get the AI to reply with JSON your workflow can use." },
+            { "id": "2.3.3", "title": "Fixed labels (enums)", "min": 10, "device": "laptop", "goal": "Limit the AI to a fixed set of allowed answers." },
+            { "id": "2.3.4", "title": "JSON schemas", "min": 10, "device": "laptop", "goal": "Define exactly what the output must look like with a schema." },
+            { "id": "2.3.5", "title": "The Structured Output Parser", "min": 10, "device": "laptop", "goal": "Enforce structured output with n8n's parser." },
+            { "id": "2.3.6", "title": "Handling bad output", "min": 10, "device": "laptop", "goal": "Validate AI output and recover when it's wrong." },
+            { "id": "2.3.7", "title": "Practice: route emails by category", "min": 10, "device": "laptop", "goal": "Build a classifier that routes emails to the right team." }
+          ]
+        },
+        {
+          "id": "2.4",
+          "title": "Cost, Speed & Quality Control",
+          "modules": [
+            { "id": "2.4.1", "title": "Temperature and consistency", "min": 5, "device": "phone", "goal": "Choose settings that make AI output predictable." },
+            { "id": "2.4.2", "title": "Cutting token costs", "min": 10, "device": "laptop", "goal": "Reduce AI costs without hurting quality." },
+            { "id": "2.4.3", "title": "Avoiding duplicate AI calls", "min": 5, "device": "laptop", "goal": "Stop paying twice for the same work." },
+            { "id": "2.4.4", "title": "Human approval steps", "min": 10, "device": "laptop", "goal": "Add a human check before AI actions go out." },
+            { "id": "2.4.5", "title": "What AI should never do alone", "min": 5, "device": "phone", "goal": "Know which actions always need a human in the loop." }
+          ]
+        },
+        {
+          "id": "2.5",
+          "title": "JavaScript for n8n",
+          "modules": [
+            { "id": "2.5.1", "title": "Code node basics", "min": 10, "device": "laptop", "goal": "Read input items and return output items in a Code node." },
+            { "id": "2.5.2", "title": "Variables, objects, and arrays", "min": 10, "device": "laptop", "goal": "Work with the data structures n8n uses." },
+            { "id": "2.5.3", "title": "map, filter, and find", "min": 10, "device": "laptop", "goal": "Transform lists of items in a single line." },
+            { "id": "2.5.4", "title": "Strings and dates in code", "min": 10, "device": "laptop", "goal": "Clean text and handle dates in JavaScript." },
+            { "id": "2.5.5", "title": "Code or nodes?", "min": 5, "device": "phone", "goal": "Decide when a Code node is the right tool." },
+            { "id": "2.5.6", "title": "Let AI write your code", "min": 10, "device": "laptop", "goal": "Use AI to write and debug Code-node snippets safely." }
+          ]
+        },
+        {
+          "id": "2.6",
+          "title": "Build 2: AI Lead Qualifier",
+          "build": true,
+          "modules": [
+            { "id": "2.6.1", "title": "The client brief", "min": 5, "device": "phone", "goal": "Understand the problem and define the lead-scoring criteria." },
+            { "id": "2.6.2", "title": "Enriching lead data", "min": 10, "device": "laptop", "goal": "Look up extra information about each lead automatically." },
+            { "id": "2.6.3", "title": "AI scoring with structured output", "min": 10, "device": "laptop", "goal": "Score each lead with AI and get a clean, usable result." },
+            { "id": "2.6.4", "title": "Personalized reply drafts", "min": 10, "device": "laptop", "goal": "Write a tailored reply for each lead." },
+            { "id": "2.6.5", "title": "Logging to a CRM", "min": 10, "device": "laptop", "goal": "Save every lead and score to a CRM." },
+            { "id": "2.6.6", "title": "Fast-tracking hot leads", "min": 10, "device": "laptop", "goal": "Alert the owner instantly about high-value leads." },
+            { "id": "2.6.7", "title": "Test and demo", "min": 10, "device": "laptop", "goal": "Test with 10 sample leads and record your demo." }
+          ]
+        },
+        {
+          "id": "2.7",
+          "title": "Build 3: Inbox Triage",
+          "build": true,
+          "modules": [
+            { "id": "2.7.1", "title": "The client brief", "min": 5, "device": "phone", "goal": "Understand the inbox problem and the triage rules." },
+            { "id": "2.7.2", "title": "Reading emails with the Gmail trigger", "min": 10, "device": "laptop", "goal": "Start a workflow whenever a new email arrives." },
+            { "id": "2.7.3", "title": "Classify and extract", "min": 10, "device": "laptop", "goal": "Categorize each email and pull out key details." },
+            { "id": "2.7.4", "title": "Drafting replies in Gmail", "min": 10, "device": "laptop", "goal": "Save AI-written reply drafts for a human to send." },
+            { "id": "2.7.5", "title": "Labels and routing", "min": 10, "device": "laptop", "goal": "Label emails and forward them to the right person." },
+            { "id": "2.7.6", "title": "The daily digest", "min": 10, "device": "laptop", "goal": "Send a daily summary of everything that came in." }
+          ]
+        },
+        {
+          "id": "2.8",
+          "title": "Build 4: Content Repurposer",
+          "build": true,
+          "modules": [
+            { "id": "2.8.1", "title": "The client brief", "min": 5, "device": "phone", "goal": "Understand the content problem and the output formats." },
+            { "id": "2.8.2", "title": "Getting the source content", "min": 10, "device": "laptop", "goal": "Pull in blog posts or video transcripts automatically." },
+            { "id": "2.8.3", "title": "Generating posts for each platform", "min": 10, "device": "laptop", "goal": "Turn one piece of content into posts for several platforms." },
+            { "id": "2.8.4", "title": "Approval before publishing", "min": 10, "device": "laptop", "goal": "Send drafts for approval before anything goes live." },
+            { "id": "2.8.5", "title": "Saving to a content calendar", "min": 10, "device": "laptop", "goal": "Organize approved posts in a content calendar." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "AI Agents & Chatbots",
+      "when": "Weeks 5–6",
+      "summary": "Build agents that use tools, chatbots that answer from company documents, and systems ready for real clients.",
+      "units": [
+        {
+          "id": "3.1",
+          "title": "Agent Fundamentals",
+          "modules": [
+            { "id": "3.1.1", "title": "What makes something an agent", "min": 5, "device": "phone", "goal": "Understand how agents decide what to do next." },
+            { "id": "3.1.2", "title": "Workflow or agent?", "min": 5, "device": "phone", "goal": "Use a simple checklist to choose between a workflow and an agent." },
+            { "id": "3.1.3", "title": "The AI Agent node", "min": 10, "device": "laptop", "goal": "Set up an agent with a model, tools, and memory in n8n." },
+            { "id": "3.1.4", "title": "Giving agents tools", "min": 10, "device": "laptop", "goal": "Let an agent use apps and workflows as tools." },
+            { "id": "3.1.5", "title": "Conversation memory", "min": 10, "device": "laptop", "goal": "Make an agent remember earlier parts of a conversation." },
+            { "id": "3.1.6", "title": "Writing agent instructions", "min": 10, "device": "laptop", "goal": "Write system prompts that keep agents on task." },
+            { "id": "3.1.7", "title": "Guardrails and limits", "min": 10, "device": "laptop", "goal": "Stop agents from looping, overspending, or overstepping." }
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "RAG: Knowledge Chatbots",
+          "modules": [
+            { "id": "3.2.1", "title": "RAG explained", "min": 5, "device": "phone", "goal": "Understand how chatbots answer from a company's documents." },
+            { "id": "3.2.2", "title": "Embeddings in plain English", "min": 5, "device": "phone", "goal": "Understand how text becomes searchable by meaning." },
+            { "id": "3.2.3", "title": "Chunking documents", "min": 10, "device": "laptop", "goal": "Split documents into pieces that retrieve well." },
+            { "id": "3.2.4", "title": "Vector stores", "min": 10, "device": "laptop", "goal": "Store and search embeddings in a vector database." },
+            { "id": "3.2.5", "title": "The ingestion workflow", "min": 10, "device": "laptop", "goal": "Build a workflow that loads documents into a vector store." },
+            { "id": "3.2.6", "title": "The retrieval workflow", "min": 10, "device": "laptop", "goal": "Answer questions using the most relevant chunks." },
+            { "id": "3.2.7", "title": "Better answers and citations", "min": 10, "device": "laptop", "goal": "Improve accuracy and show where answers come from." },
+            { "id": "3.2.8", "title": "Keeping knowledge fresh", "min": 10, "device": "laptop", "goal": "Update the knowledge base when documents change." }
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "Build 5: Website Support Chatbot",
+          "build": true,
+          "modules": [
+            { "id": "3.3.1", "title": "The client brief", "min": 5, "device": "phone", "goal": "Understand the support problem and what the bot must handle." },
+            { "id": "3.3.2", "title": "Loading the client's knowledge", "min": 10, "device": "laptop", "goal": "Ingest the client's FAQ and website content." },
+            { "id": "3.3.3", "title": "Chat trigger and agent setup", "min": 10, "device": "laptop", "goal": "Build the chatbot agent and connect it to the knowledge base." },
+            { "id": "3.3.4", "title": "Handing off to a human", "min": 10, "device": "laptop", "goal": "Pass conversations to a person when the bot can't help." },
+            { "id": "3.3.5", "title": "Adding the chat widget to a website", "min": 10, "device": "laptop", "goal": "Embed the chatbot on a real web page." },
+            { "id": "3.3.6", "title": "Testing with tricky questions", "min": 10, "device": "laptop", "goal": "Find and fix weak spots before a client does." },
+            { "id": "3.3.7", "title": "Record your demo", "min": 10, "device": "laptop", "goal": "Record a demo that shows the bot's value." }
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "Build 6: Appointment Booking Agent",
+          "build": true,
+          "modules": [
+            { "id": "3.4.1", "title": "The client brief", "min": 5, "device": "phone", "goal": "Understand the booking problem and the business rules." },
+            { "id": "3.4.2", "title": "Checking calendar availability", "min": 10, "device": "laptop", "goal": "Give the agent a tool to find open time slots." },
+            { "id": "3.4.3", "title": "Booking and confirming", "min": 10, "device": "laptop", "goal": "Create bookings and send confirmations." },
+            { "id": "3.4.4", "title": "Rescheduling and cancelling", "min": 10, "device": "laptop", "goal": "Handle changes to existing appointments." },
+            { "id": "3.4.5", "title": "Time zones and edge cases", "min": 10, "device": "laptop", "goal": "Handle time zones, double-bookings, and odd requests." },
+            { "id": "3.4.6", "title": "Record your demo", "min": 10, "device": "laptop", "goal": "Record a demo of a full booking conversation." }
+          ]
+        },
+        {
+          "id": "3.5",
+          "title": "Voice AI Agents",
+          "modules": [
+            { "id": "3.5.1", "title": "How voice agents work", "min": 5, "device": "phone", "goal": "Understand speech-to-text, the AI brain, and text-to-speech." },
+            { "id": "3.5.2", "title": "Voice platforms compared", "min": 5, "device": "phone", "goal": "Know the main voice AI platforms and when to use each." },
+            { "id": "3.5.3", "title": "Build a simple AI receptionist", "min": 10, "device": "laptop", "goal": "Create a voice agent that answers common calls." },
+            { "id": "3.5.4", "title": "Connecting voice agents to n8n", "min": 10, "device": "laptop", "goal": "Let a voice agent trigger workflows during calls." },
+            { "id": "3.5.5", "title": "Selling voice agents", "min": 5, "device": "phone", "goal": "Know the best use cases and how to price them." }
+          ]
+        },
+        {
+          "id": "3.6",
+          "title": "Production & Delivery",
+          "modules": [
+            { "id": "3.6.1", "title": "Hosting n8n for clients", "min": 10, "device": "phone", "goal": "Choose between n8n Cloud and self-hosting for client work." },
+            { "id": "3.6.2", "title": "Security and data privacy", "min": 10, "device": "phone", "goal": "Protect client credentials and data, and understand GDPR basics." },
+            { "id": "3.6.3", "title": "Monitoring live workflows", "min": 10, "device": "laptop", "goal": "Know when client automations need attention." },
+            { "id": "3.6.4", "title": "Documentation and handoff", "min": 10, "device": "laptop", "goal": "Write documentation clients — and future you — can follow." },
+            { "id": "3.6.5", "title": "Versioning and backups", "min": 10, "device": "laptop", "goal": "Back up workflows and roll back safely." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Offer & Portfolio",
+      "when": "Week 7",
+      "summary": "Pick a niche, package an offer clients can say yes to, and build the proof that sells it.",
+      "units": [
+        {
+          "id": "4.1",
+          "title": "Choosing Your Niche",
+          "modules": [
+            { "id": "4.1.1", "title": "Why niching wins", "min": 5, "device": "phone", "goal": "Understand why specialists win more clients at higher prices." },
+            { "id": "4.1.2", "title": "Scoring niches", "min": 10, "device": "phone", "goal": "Score niches on pain, budget, and how easy they are to reach." },
+            { "id": "4.1.3", "title": "Researching a niche's workflows", "min": 10, "device": "laptop", "goal": "Find the repetitive work a niche struggles with." },
+            { "id": "4.1.4", "title": "Pick your niche", "min": 10, "device": "phone", "goal": "Commit to one niche and one painful problem." }
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": "Crafting Your Offer",
+          "modules": [
+            { "id": "4.2.1", "title": "Outcome-based offers", "min": 10, "device": "phone", "goal": "Write an offer around a result, not a technology." },
+            { "id": "4.2.2", "title": "Packaging: audit, build, retainer", "min": 10, "device": "phone", "goal": "Structure your services so clients can easily say yes." },
+            { "id": "4.2.3", "title": "Pricing your offer", "min": 10, "device": "phone", "goal": "Set your setup fee and monthly retainer." },
+            { "id": "4.2.4", "title": "Guarantees and risk reversal", "min": 5, "device": "phone", "goal": "Lower the risk of saying yes for the client." },
+            { "id": "4.2.5", "title": "Write your one-page offer", "min": 10, "device": "laptop", "goal": "Put your offer on a single page you can send." }
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "Portfolio & Proof",
+          "modules": [
+            { "id": "4.3.1", "title": "What makes a demo convincing", "min": 5, "device": "phone", "goal": "Know what prospects need to see in a demo." },
+            { "id": "4.3.2", "title": "Recording great Loom demos", "min": 10, "device": "laptop", "goal": "Record clear, short demos that sell." },
+            { "id": "4.3.3", "title": "Case studies without clients", "min": 10, "device": "laptop", "goal": "Write case studies from your builds, even before you have clients." },
+            { "id": "4.3.4", "title": "Polish your top 3 demos", "min": 10, "device": "laptop", "goal": "Get your three best builds ready to show." }
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "Online Presence",
+          "modules": [
+            { "id": "4.4.1", "title": "A LinkedIn profile that sells", "min": 10, "device": "laptop", "goal": "Turn your LinkedIn profile into a client magnet." },
+            { "id": "4.4.2", "title": "A one-page website", "min": 10, "device": "laptop", "goal": "Launch a simple website for your agency." },
+            { "id": "4.4.3", "title": "Posting what you build", "min": 10, "device": "phone", "goal": "Attract clients by sharing your work." },
+            { "id": "4.4.4", "title": "Automate your own booking", "min": 10, "device": "laptop", "goal": "Use your own automations for booking calls and intake." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Getting Clients",
+      "when": "Week 2 onward — in parallel",
+      "summary": "Find leads, start conversations, run discovery calls, close deals, and keep clients paying monthly.",
+      "units": [
+        {
+          "id": "5.1",
+          "title": "Finding Leads",
+          "modules": [
+            { "id": "5.1.1", "title": "Where international clients are", "min": 5, "device": "phone", "goal": "Know the best channels for finding US, UK, and EU clients." },
+            { "id": "5.1.2", "title": "Building a lead list", "min": 10, "device": "laptop", "goal": "Build a targeted list of prospects in your niche." },
+            { "id": "5.1.3", "title": "Automating lead research", "min": 10, "device": "laptop", "goal": "Use n8n and AI to research prospects for you." },
+            { "id": "5.1.4", "title": "Upwork profile and proposals", "min": 10, "device": "laptop", "goal": "Set up Upwork and write proposals that win." },
+            { "id": "5.1.5", "title": "Communities and referrals", "min": 5, "device": "phone", "goal": "Get clients through communities and your network." }
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "Outreach",
+          "modules": [
+            { "id": "5.2.1", "title": "Cold email basics and deliverability", "min": 10, "device": "phone", "goal": "Set up cold email so it lands in the inbox, not spam." },
+            { "id": "5.2.2", "title": "Cold emails that get replies", "min": 10, "device": "phone", "goal": "Write short cold emails that start conversations." },
+            { "id": "5.2.3", "title": "Personalization at scale with AI", "min": 10, "device": "laptop", "goal": "Personalize hundreds of emails with AI." },
+            { "id": "5.2.4", "title": "LinkedIn outreach", "min": 10, "device": "phone", "goal": "Start conversations with prospects on LinkedIn." },
+            { "id": "5.2.5", "title": "Follow-up sequences", "min": 5, "device": "phone", "goal": "Follow up without being annoying." },
+            { "id": "5.2.6", "title": "Tracking your numbers", "min": 5, "device": "phone", "goal": "Track outreach metrics to know what's working." }
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "Discovery Calls",
+          "modules": [
+            { "id": "5.3.1", "title": "How to structure a call", "min": 10, "device": "phone", "goal": "Run a discovery call with a clear structure." },
+            { "id": "5.3.2", "title": "Finding the expensive problem", "min": 10, "device": "phone", "goal": "Ask questions that uncover the problem worth paying to fix." },
+            { "id": "5.3.3", "title": "Calculating ROI on the call", "min": 10, "device": "phone", "goal": "Show the client the value in their own numbers." },
+            { "id": "5.3.4", "title": "Handling objections", "min": 10, "device": "phone", "goal": "Respond calmly to price, timing, and trust objections." },
+            { "id": "5.3.5", "title": "Role-play practice", "min": 10, "device": "phone", "goal": "Practice a full discovery call." }
+          ]
+        },
+        {
+          "id": "5.4",
+          "title": "Proposals & Closing",
+          "modules": [
+            { "id": "5.4.1", "title": "Proposals that close", "min": 10, "device": "laptop", "goal": "Write proposals that make yes the easy answer." },
+            { "id": "5.4.2", "title": "Scoping to avoid scope creep", "min": 10, "device": "phone", "goal": "Define exactly what's included — and what isn't." },
+            { "id": "5.4.3", "title": "Contracts and payment terms", "min": 10, "device": "phone", "goal": "Protect yourself with simple contracts and deposits." },
+            { "id": "5.4.4", "title": "Getting paid internationally", "min": 5, "device": "phone", "goal": "Set up ways to receive payments from abroad." },
+            { "id": "5.4.5", "title": "Closing and onboarding", "min": 10, "device": "laptop", "goal": "Turn a yes into a smooth project start." }
+          ]
+        },
+        {
+          "id": "5.5",
+          "title": "Delivery & Retention",
+          "modules": [
+            { "id": "5.5.1", "title": "Kickoff and access", "min": 10, "device": "laptop", "goal": "Start projects with everything you need." },
+            { "id": "5.5.2", "title": "Keeping clients updated", "min": 5, "device": "phone", "goal": "Communicate progress so clients stay confident." },
+            { "id": "5.5.3", "title": "Handoff and training", "min": 10, "device": "laptop", "goal": "Hand over the system and train the client's team." },
+            { "id": "5.5.4", "title": "Turning projects into retainers", "min": 10, "device": "phone", "goal": "Keep clients paying monthly after the project." },
+            { "id": "5.5.5", "title": "Testimonials and referrals", "min": 5, "device": "phone", "goal": "Get testimonials and referrals from happy clients." }
+          ]
+        }
+      ]
+    }
+  ]
+}
